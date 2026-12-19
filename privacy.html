@@ -11,11 +11,11 @@
   <p class="lang"><a href="privacidade.html">Português</a> · <a href="index.html">Home</a></p>
   <header>
     <h1>Privacy Policy</h1>
-    <p class="muted">One Wrong Step · Effective date: 26 October 2026</p>
+    <p class="muted">One Wrong Step · Effective date: 20 December 2026</p>
   </header>
 
   <div class="card">
-    <p>This policy explains what information the mobile game <strong>One Wrong Step</strong> (the "Game") and its partners collect, why, and the choices you have. The Game is free to play and is funded by advertising.</p>
+    <p>This policy explains what information the mobile game <strong>One Wrong Step</strong> (the "Game") and its partners collect, why, and the choices you have. The Game is free to play and is funded by advertising and optional in-app purchases.</p>
     <p><strong>Who we are:</strong> the Game is made by ToBeGreat, an independent game developer based in Mozambique ("we", "us"). Contact: <a href="mailto:tobegreat.games@gmail.com">tobegreat.games@gmail.com</a>.</p>
   </div>
 
@@ -26,11 +26,13 @@
     <tr><td>Advertising ID, IP address, device and app information, ad interactions</td><td>Our advertising partners</td><td>To show ads, measure them, limit how often you see them and prevent fraud</td></tr>
     <tr><td>Gameplay events (for example levels started and finished, ads watched) and an app instance ID</td><td>Google Firebase Analytics</td><td>To understand how the Game is played and improve it</td></tr>
     <tr><td>Crash reports</td><td>Google Firebase Crashlytics</td><td>To find and fix crashes</td></tr>
+    <tr><td>Purchase confirmations (product, order number, signed receipt)</td><td>Google Play or the Apple App Store; checked and kept on your device</td><td>To deliver and restore what you bought</td></tr>
+    <tr><td>Only if you use "Invite friends": your invite code, a one-way fingerprint of your device ID, a random install ID and a Google Play Integrity check</td><td>Our invite server (hosted by Cloudflare) and Google Play</td><td>To count each friend once, give the rewards and stop cheating</td></tr>
   </table>
-  <p>We do not ask for your name, email, phone number, contacts, photos or precise location, and we do not run our own servers that store your data.</p>
+  <p>We do not ask for your name, email, phone number, contacts, photos or precise location. The only server we run is the invite server described in section 6; it stores no names, emails or IP addresses.</p>
 
   <h2>2. Information stored on your device</h2>
-  <p>The Game saves your progress (levels, stars, items, heroes, upgrades), settings, the year of birth you enter on first launch and your privacy choices <strong>only on your device</strong>. We cannot see it. Uninstalling the Game deletes it.</p>
+  <p>The Game saves your progress (levels, stars, items, heroes, upgrades, a level you saved to continue later), settings, the year of birth you enter on first launch, your privacy choices and the list of purchases already delivered <strong>only on your device</strong>. We cannot see it. Uninstalling the Game deletes it.</p>
   <p>We ask for your year of birth only to show ads suitable for your age and to apply the privacy rules that apply to you. We do not store your exact date of birth.</p>
 
   <h2>3. Advertising</h2>
@@ -43,44 +45,60 @@
   <p>Partner policies: <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity / ironSource</a> · <a href="https://policies.google.com/technologies/partner-sites">Google</a>.</p>
 
   <h2>4. Analytics and crash reports</h2>
-  <p>We use <strong>Google Firebase Analytics</strong> to see how the Game is played, for example which levels are started, won or lost, how long they take, which rewarded ads are watched and how much ad revenue they generate. Firebase uses an app instance ID (a random identifier for this installation) and device information such as model, operating system, language and country.</p>
+  <p>We use <strong>Google Firebase Analytics</strong> to see how the Game is played, for example which levels are started, won or lost, how long they take, where in a level players fail, which rewarded ads are watched, how much ad revenue they generate and which purchases are made (product and price, never payment details). Firebase uses an app instance ID (a random identifier for this installation) and device information such as model, operating system, language and country.</p>
   <p>Analytics starts only after you answer the privacy questions. In the EEA, UK and Switzerland it is used only with your consent. For players under 13 and players who opt out of the sale or sharing of their data, analytics is never used for advertising.</p>
   <p>We use <strong>Google Firebase Crashlytics</strong> to receive reports when the Game crashes: the error, the device model and system version, the state of the Game (for example the level being played) and the app instance ID. Crash reports are used only to fix problems.</p>
   <p>Google's policy: <a href="https://firebase.google.com/support/privacy">Firebase privacy</a>.</p>
 
-  <h2>5. Time check</h2>
+  <h2>5. Purchases</h2>
+  <p>The Game offers optional purchases: packs of fruits, coins and diamonds, offers, heroes, "No ads" and the VIP subscription. Payments are processed by <strong>Google Play</strong> (or the Apple App Store). We never receive your card or payment details.</p>
+  <p>When you buy something, the store sends the Game a confirmation with the product, an order number and a signed receipt. The Game checks the receipt on your device, delivers the item and keeps the order numbers on your device so that nothing is delivered twice. Permanent items ("No ads", heroes) and active subscriptions are restored from the store when you reinstall. Subscriptions are managed and cancelled in Google Play (or your Apple account settings). In-app purchases can be blocked or require approval with the store's parental controls.</p>
+
+  <h2>6. Inviting friends</h2>
+  <p>"Invite friends" lets you share a link with your invite code and earn rewards when friends start playing. It is optional. The Game contacts our invite server <strong>only</strong> after you open the Invite friends screen, or when you open the Game through a friend's link or type a friend's code. It is not available to players under 13.</p>
+  <ul>
+    <li><strong>What is sent:</strong> your invite code (or your friend's), a random ID for this installation, a one-way fingerprint (SHA-256 hash) of the device's Android ID, which cannot be turned back into the ID, and, when a friend is counted, a Google Play Integrity token.</li>
+    <li><strong>Google Play Integrity:</strong> Google checks that the Game was installed from Google Play and runs on a real device, and tells our server only the result. It is used to stop fake invites.</li>
+    <li><strong>Install referrer:</strong> on first launch the Game asks Google Play, on your device, whether it was installed from an invite link. Nothing leaves the device unless the link contains an invite code.</li>
+    <li><strong>What is stored:</strong> invite codes, device fingerprints, how many friends each code brought and the dates. No names, emails, IP addresses or gameplay data. Our server runs on <strong>Cloudflare</strong>, which, like any web host, sees your IP address to deliver the request (<a href="https://www.cloudflare.com/privacypolicy/">Cloudflare privacy</a>).</li>
+    <li><strong>Sharing:</strong> when you share, you choose the app and the people; the message contains your invite code and the Game's store link.</li>
+  </ul>
+
+  <h2>7. Ratings</h2>
+  <p>The Game may ask you once to rate it, and Settings has a "Rate us" button. The rating window is shown by Google Play (In-App Review); your rating and review go to Google Play under its own terms, and we do not learn whether or how you rated.</p>
+
+  <h2>8. Time check</h2>
   <p>To protect in-game timers (for example ticket refills) from clock changes, the Game reads the current time from public web servers (google.com, cloudflare.com, apple.com). These requests contain no personal data from the Game; like any web request, the server sees your IP address.</p>
 
-  <h2>6. Children</h2>
+  <h2>9. Children</h2>
   <p>The Game is suitable for all ages. On first launch it asks for the year of birth in a neutral way. If you are under 13:</p>
   <ul>
     <li>ads are requested as child-directed, without personalization or interest-based targeting;</li>
     <li>the Apple tracking request is not shown;</li>
-    <li>analytics and crash reports are used only to run and improve the Game, never for advertising.</li>
+    <li>analytics and crash reports are used only to run and improve the Game, never for advertising;</li>
+    <li>Invite friends is turned off, so no device fingerprint is sent.</li>
   </ul>
   <p>We do not knowingly collect personal information such as names, emails or photos from children. Parents or guardians who have questions can contact us at the email above.</p>
 
-  <h2>7. Your choices</h2>
+  <h2>10. Your choices</h2>
   <ul>
     <li><strong>Privacy settings in the Game:</strong> open Settings, then Privacy, to change your consent (Europe) or turn on "Do not sell or share my personal information" (United States).</li>
     <li><strong>Apple devices:</strong> you can allow or deny tracking in Settings, Privacy &amp; Security, Tracking.</li>
     <li><strong>Android devices:</strong> you can reset or delete your advertising ID in the device settings (Google, Ads).</li>
     <li><strong>Delete local data:</strong> uninstall the Game.</li>
+    <li><strong>Delete invite data:</strong> email us your invite code (shown in Settings, Account, Invite friends) and we will delete it and the device fingerprints linked to it.</li>
   </ul>
 
-  <h2>8. Legal bases (EEA, UK and Switzerland)</h2>
-  <p>We rely on your <strong>consent</strong> for personalized ads and analytics, and on our <strong>legitimate interests</strong> for crash reports, non-personalized ads that keep the Game free, ad measurement and fraud prevention. You can withdraw consent at any time in the Game's settings.</p>
+  <h2>11. Legal bases (EEA, UK and Switzerland)</h2>
+  <p>We rely on your <strong>consent</strong> for personalized ads and analytics; on the <strong>performance of our agreement with you</strong> to deliver purchases and the invite rewards you ask for; and on our <strong>legitimate interests</strong> for crash reports, non-personalized ads that keep the Game free, ad measurement and fraud prevention (including the invite checks). You can withdraw consent at any time in the Game's settings.</p>
 
-  <h2>9. Your rights</h2>
-  <p>Depending on where you live (for example under the GDPR or the California Consumer Privacy Act), you may have the right to access, correct, delete or receive a copy of your data, to object to or restrict its use, to withdraw consent and to opt out of the sale or sharing of personal information. Because the Game keeps your data on your device, most requests are handled by changing your settings or uninstalling. For data held by Firebase or our ad partners, contact us and we will help, or use the partners' own tools linked above. You may also complain to your local data protection authority.</p>
+  <h2>12. Your rights</h2>
+  <p>Depending on where you live (for example under the GDPR or the California Consumer Privacy Act), you may have the right to access, correct, delete or receive a copy of your data, to object to or restrict its use, to withdraw consent and to opt out of the sale or sharing of personal information. Because the Game keeps most data on your device, most requests are handled by changing your settings or uninstalling. For invite data, send us your invite code. For data held by Firebase or our ad partners, contact us and we will help, or use the partners' own tools linked above. You may also complain to your local data protection authority.</p>
 
-  <h2>10. International transfers and retention</h2>
-  <p>Our partners may process data in other countries, including the United States, under their own safeguards. Data on your device stays until you uninstall the Game. Firebase Analytics data is kept for up to 14 months and crash reports for about 90 days. Ad partners keep data according to their own policies.</p>
+  <h2>13. International transfers and retention</h2>
+  <p>Our partners may process data in other countries, including the United States, under their own safeguards. Data on your device stays until you uninstall the Game. Firebase Analytics data is kept for up to 14 months and crash reports for about 90 days. Invite data is kept while the invite program runs, so that each device counts only once, or until you ask us to delete it. Ad partners and the stores keep data according to their own policies.</p>
 
-  <h2>11. Purchases</h2>
-  <p>If the Game offers purchases, payments are processed by Google Play or the Apple App Store. We receive only a confirmation of the purchase, never your card or payment details.</p>
-
-  <h2>12. Changes and contact</h2>
+  <h2>14. Changes and contact</h2>
   <p>We may update this policy; the effective date at the top will change, and important changes will be shown in the Game. Questions: <a href="mailto:tobegreat.games@gmail.com">tobegreat.games@gmail.com</a>.</p>
 
   <footer>© 2026 ToBeGreat · <a href="index.html">One Wrong Step</a></footer>
